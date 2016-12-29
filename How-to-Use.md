@@ -36,13 +36,13 @@ andlert.log(message,type);
 ```
 shorthand available to "success" and "error"
 ```js
-andlert.success( message ); //same as andlert.log(message,"success");
-andlert.error( message ); //same as andlert.log(message,"error");
+andlert.success(message); //same as andlert.log(message,"success");
+andlert.error(message); //same as andlert.log(message,"error");
 ```
 extend method allows for custom methods
 ```js
 andlert.custom = andlert.extend("custom");
-andlert.custom( message ); //same as andlert.log(message,"custom");
+andlert.custom(message); //same as andlert.log(message,"custom");
 ```
 ```js
 andlert.alert( message,function(){ 
