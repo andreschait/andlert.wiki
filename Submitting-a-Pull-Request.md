@@ -15,7 +15,7 @@ In a terminal, inside the root of the andlert folder simply type `grunt` ([More 
 grunt
 ```
 
-![Grunt](http://cl.ly/image/182I3I1e1C0a/Grunt.png)
+![Grunt](https://s29.postimg.org/4v21s87tz/screenshot.png)
 
 This will lint and run unit tests on the src/andlert.js file before creating the lib/andlert.js and lib/andlert.min.js.
 
